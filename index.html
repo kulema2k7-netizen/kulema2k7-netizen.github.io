@@ -156,6 +156,8 @@ section{padding-block:72px}
 .shot.wide{grid-column:1/-1;aspect-ratio:1335/702}
 .video{grid-column:1/-1;aspect-ratio:16/9;max-width:100%;margin:0;border-radius:var(--r-m);overflow:hidden;background:#0b1026}
 .video video{display:block;width:100%;height:100%;object-fit:cover}
+.video-demo{grid-column:1/-1}
+.video-demo .btn{margin-top:16px}
 @media (max-width:860px){.shots{grid-template-columns:1fr}}
 
 /* Radio */
@@ -267,12 +269,15 @@ footer{padding-block:40px 56px;color:var(--fg-3);font-size:14px;display:flex;fle
     <div class="wrap">
       <div class="head"><span class="eyebrow">Примеры</span><h2>Как это выглядит вживую</h2></div>
       <div class="shots">
+        <div class="video-demo">
+          <figure class="video pane"><video src="video/glass-launcher-demo.mp4" poster="video/glass-launcher-demo-poster.jpg" controls playsinline preload="none" aria-label="Glass Launcher на телевизоре: Орбита, радио и Окно"></video></figure>
+          <a class="btn solid" href="#svyaz">Записаться на установку</a>
+        </div>
         <figure class="shot wide pane"><img src="img/tv-home.jpg" alt="Главный экран Glass: часы и избранные приложения" loading="lazy"><figcaption>Главный экран Glass: часы и любимые приложения</figcaption></figure>
         <figure class="shot pane"><img src="img/tv-settings.jpg" alt="Меню настроек Glass на телевизоре" loading="lazy"><figcaption>Настройки Glass в одном меню</figcaption></figure>
         <figure class="shot pane"><img src="img/tv-night.jpg" alt="Ночные часы Glass на тёмном экране" loading="lazy"><figcaption>Ночной режим: только часы</figcaption></figure>
         <figure class="shot pane"><img src="img/tv-sections.jpg" alt="Свёрнутые разделы Избранное и Прочее" loading="lazy"><figcaption>Разделы сворачиваются</figcaption></figure>
         <figure class="shot pane"><img src="img/tv-rename.jpg" alt="Переименование раздела с экранной клавиатуры" loading="lazy"><figcaption>Название раздела меняется с пульта</figcaption></figure>
-        <figure class="video pane"><video src="video/glass-promo.mp4" poster="video/glass-promo-poster.jpg" controls playsinline preload="none" aria-label="Видео: как выглядит Glass на телевизоре"></video></figure>
       </div>
     </div>
   </section>
